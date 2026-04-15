@@ -1,128 +1,118 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2487.7">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-  </style>
+<meta charset="UTF-8">
+<title>Google</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  .logo {
+    font-size: 70px;
+    margin-top: 120px;
+    font-weight: bold;
+  }
+
+  .logo span:nth-child(1) { color: #4285F4; }
+  .logo span:nth-child(2) { color: #EA4335; }
+  .logo span:nth-child(3) { color: #FBBC05; }
+  .logo span:nth-child(4) { color: #4285F4; }
+  .logo span:nth-child(5) { color: #34A853; }
+  .logo span:nth-child(6) { color: #EA4335; }
+
+  .search-box {
+    margin-top: 20px;
+  }
+
+  input {
+    width: 500px;
+    max-width: 80%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 24px;
+    border: 1px solid #ccc;
+    outline: none;
+  }
+
+  button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #f8f9fa;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+
+  #results {
+    text-align: left;
+    max-width: 700px;
+    margin: 40px auto;
+    display: none;
+  }
+
+  .result-title {
+    color: #1a0dab;
+    font-size: 18px;
+    margin-bottom: 5px;
+  }
+
+  .result-link {
+    color: #006621;
+    font-size: 14px;
+  }
+
+  .result-desc {
+    font-size: 14px;
+    color: #545454;
+  }
+</style>
 </head>
 <body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="en"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
-<p class="p1">&lt;title&gt;Google&lt;/title&gt;</p>
-<p class="p1">&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>body {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>font-family: Arial, sans-serif;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>background: #fff;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>margin: 0;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>padding: 0;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>text-align: center;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>.logo {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>font-size: 70px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 120px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>font-weight: bold;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>.logo span:nth-child(1) { color: #4285F4; }</p>
-<p class="p1"><span class="Apple-converted-space">  </span>.logo span:nth-child(2) { color: #EA4335; }</p>
-<p class="p1"><span class="Apple-converted-space">  </span>.logo span:nth-child(3) { color: #FBBC05; }</p>
-<p class="p1"><span class="Apple-converted-space">  </span>.logo span:nth-child(4) { color: #4285F4; }</p>
-<p class="p1"><span class="Apple-converted-space">  </span>.logo span:nth-child(5) { color: #34A853; }</p>
-<p class="p1"><span class="Apple-converted-space">  </span>.logo span:nth-child(6) { color: #EA4335; }</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>.search-box {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 20px;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>input {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>width: 500px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>max-width: 80%;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>padding: 12px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>font-size: 16px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 24px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid #ccc;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>outline: none;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>button {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 20px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>padding: 10px 20px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>border: none;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>background: #f8f9fa;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>cursor: pointer;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 4px;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>#results {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>text-align: left;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>max-width: 700px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>margin: 40px auto;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>display: none;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>.result-title {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>color: #1a0dab;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>font-size: 18px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 5px;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>.result-link {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>color: #006621;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>font-size: 14px;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>.result-desc {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>font-size: 14px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>color: #545454;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p1">&lt;/style&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body&gt;</p>
-<p class="p2"><br></p>
-<p class="p1">&lt;div class="logo"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;span&gt;G&lt;/span&gt;&lt;span&gt;o&lt;/span&gt;&lt;span&gt;o&lt;/span&gt;&lt;span&gt;g&lt;/span&gt;&lt;span&gt;l&lt;/span&gt;&lt;span&gt;e&lt;/span&gt;</p>
-<p class="p1">&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1">&lt;div class="search-box"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;input type="text" id="searchInput" placeholder="Search Google"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;br&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;button onclick="doSearch()"&gt;Google Search&lt;/button&gt;</p>
-<p class="p1">&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1">&lt;div id="results"&gt;&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1">&lt;script&gt;</p>
-<p class="p1">function doSearch() {</p>
-<p class="p1"><span class="Apple-converted-space">  </span>let query = document.getElementById("searchInput").value.toLowerCase();</p>
-<p class="p1"><span class="Apple-converted-space">  </span>let resultsDiv = document.getElementById("results");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>resultsDiv.style.display = "block";</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>if (query.includes("lasagna")) {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>resultsDiv.innerHTML = `</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="result-title"&gt;How to make lasagna&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="result-link"&gt;www.cookingbasics.com/lasagna&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="result-desc"&gt;you too dumb. Ask aubby b to make it&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>`;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">    </span>resultsDiv.innerHTML = `</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="result-title"&gt;No relevant results found&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="result-desc"&gt;Try searching something else.&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>`;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>}</p>
-<p class="p1">}</p>
-<p class="p1">&lt;/script&gt;</p>
-<p class="p2"><br></p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+
+<div class="logo">
+  <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+</div>
+
+<div class="search-box">
+  <input type="text" id="searchInput" placeholder="Search Google" onkeypress="handleKey(event)">
+  <br>
+  <button onclick="doSearch()">Google Search</button>
+</div>
+
+<div id="results"></div>
+
+<script>
+function handleKey(e) {
+  if (e.key === "Enter") {
+    doSearch();
+  }
+}
+
+function doSearch() {
+  let query = document.getElementById("searchInput").value.toLowerCase().trim();
+  let resultsDiv = document.getElementById("results");
+
+  resultsDiv.style.display = "block";
+
+  if (query.includes("lasagna")) {
+    resultsDiv.innerHTML = `
+      <div class="result-title">How to make lasagna</div>
+      <div class="result-link">www.cookingbasics.com/lasagna</div>
+      <div class="result-desc">you too dumb. Ask aubby b to make it</div>
+    `;
+  } else {
+    resultsDiv.innerHTML = `
+      <div class="result-title">No relevant results found</div>
+      <div class="result-desc">Try searching something else.</div>
+    `;
+  }
+}
+</script>
+
 </body>
 </html>
